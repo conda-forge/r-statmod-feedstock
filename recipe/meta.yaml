@@ -4,7 +4,7 @@
 
 package:
   name: r-statmod
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: 238c29536e2b060c888752d794c67ab71e735f779abff1e76f3f00e9d5354b7c
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
